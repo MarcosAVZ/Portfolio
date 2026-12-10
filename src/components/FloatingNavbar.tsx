@@ -103,15 +103,8 @@ export function FloatingNavbar() {
               })}
             </nav>
 
-            {/* CTA + Mobile toggle */}
-            <div className="flex items-center gap-3">
-              <a
-                href="mailto:marcosavanzatti@gmail.com"
-                className="hidden md:inline-flex btn-ghost items-center gap-2 text-sm"
-              >
-                Contacto
-              </a>
-
+            {/* Mobile toggle */}
+            <div className="flex items-center gap-3 md:hidden">
               {/* Mobile hamburger */}
               <button
                 onClick={() => setMenuOpen((v) => !v)}
@@ -166,14 +159,6 @@ export function FloatingNavbar() {
                   {label}
                 </motion.a>
               ))}
-              <div className="border-t border-border/50 my-2" />
-              <a
-                href="mailto:marcosavanzatti@gmail.com"
-                className="btn-ghost text-center"
-                onClick={() => setMenuOpen(false)}
-              >
-                Contacto
-              </a>
             </motion.div>
           </motion.div>
         )}
